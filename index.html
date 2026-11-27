@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f4ed">
+  <meta name="description" content="غرفه گل و گیاه و تراریوم؛ به مناسبت ولادت حضرت زهرا (س)، روز زن و روز مادر در مسجد دانشگاه امام صادق (ع).">
+  <title>یک هدیه سبز برای قدردانی | غرفه گل و گیاه</title>
+
+  <!-- فونت آنلاین؛ در صورت نبود اینترنت، فونت‌های پیش‌فرض سیستم استفاده می‌شوند. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #f8f4ed;
+      --card: #fffdf9;
+      --ink: #282923;
+      --muted: #77766d;
+      --green: #355744;
+      --green-deep: #294638;
+      --pink: #e9a6bf;
+      --yellow: #f5cf54;
+      --line: #e9e2d7;
+      --radius: 26px;
+      --shadow: 0 18px 55px rgba(58, 49, 36, .08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      overflow-x: clip;
+      background:
+        radial-gradient(circle at 8% 10%, rgba(233,166,191,.15), transparent 22rem),
+        radial-gradient(circle at 92% 35%, rgba(245,207,84,.13), transparent 20rem),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+      line-height: 1.9;
+    }
+    a, button {
+      color: inherit;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 26px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .brand-mark {
+      width: 38px; height: 38px;
+      display: grid; place-items: center;
+      color: var(--green);
+      background: #e7eee6;
+      border-radius: 14px;
+    }
+    .top-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--green);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(53,87,68,.35);
+      padding-bottom: 3px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      align-items: center;
+      gap: 30px;
+      padding: clamp(28px, 5vw, 62px);
+      min-height: 490px;
+      background: rgba(255,253,249,.88);
+      border: 1px solid rgba(255,255,255,.85);
+      border-radius: 34px;
+      box-shadow: var(--shadow);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 280px; height: 280px;
+      border: 1px solid rgba(233,166,191,.42);
+      border-radius: 50%;
+      left: -140px; top: -150px;
+    }
+    .hero-copy { position: relative; z-index: 1; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 700;
+      background: #edf2eb;
+      border-radius: 100px;
+      padding: 7px 14px;
+      margin-bottom: 20px;
+      max-width: 100%;
+    }
+    .eyebrow-dot {
+      width: 7px; height: 7px;
+      flex: 0 0 7px;
+      display: inline-block;
+      border-radius: 50%;
+      background: var(--pink);
+    }
+    h1 {
+      max-width: 610px;
+      margin: 0;
+      font-size: clamp(37px, 5.2vw, 66px);
+      line-height: 1.45;
+      letter-spacing: -1.8px;
+      font-weight: 800;
+    }
+    h1 .highlight {
+      color: var(--green);
+      position: relative;
+      white-space: nowrap;
+    }
+    h1 .highlight::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      height: 13px;
+      right: 0; left: 0; bottom: 8px;
+      background: rgba(245,207,84,.68);
+      border-radius: 12px;
+      transform: rotate(-1.5deg);
+    }
+    .intro {
+      margin: 18px 0 26px;
+      max-width: 520px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      border-radius: 14px;
+      padding: 10px 20px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      color: white;
+      background: var(--green);
+      box-shadow: 0 8px 20px rgba(53,87,68,.18);
+    }
+    .btn-secondary {
+      color: var(--green);
+      background: #f2eee5;
+    }
+
+    .hero-art {
+      position: relative;
+      display: grid;
+      place-items: center;
+      min-height: 330px;
+      isolation: isolate;
+    }
+    .hero-terrarium {
+      width: 100%;
+      max-width: 430px;
+      height: auto;
+      position: relative;
+      z-index: 1;
+    }
+    .art-halo {
+      position: absolute;
+      width: min(90%, 360px);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #f7e7e7;
+      z-index: -2;
+    }
+    .art-halo::after {
+      content: "";
+      position: absolute;
+      inset: 22px;
+      border: 1px solid rgba(53,87,68,.16);
+      border-radius: 50%;
+    }
+    .art-note {
+      position: absolute;
+      bottom: 12px;
+      right: 2%;
+      background: var(--yellow);
+      color: #393326;
+      border-radius: 16px;
+      padding: 9px 15px;
+      font-size: 12px;
+      font-weight: 700;
+      transform: rotate(-4deg);
+      box-shadow: 0 8px 20px rgba(66,53,17,.10);
+      z-index: 2;
+    }
+    .art-leaf {
+      position: absolute;
+      top: 12%; left: 10%;
+      width: 54px; height: 54px;
+      color: var(--green);
+      opacity: .8;
+      transform: rotate(-20deg);
+    }
+
+    .section-kicker {
+      color: #a36b7d;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .2px;
+      margin-bottom: 6px;
+    }
+    h2 {
+      margin: 0;
+      font-size: clamp(25px, 3.4vw, 36px);
+      line-height: 1.55;
+      font-weight: 800;
+      letter-spacing: -.7px;
+    }
+    .section-desc {
+      margin: 8px 0 0;
+      max-width: 520px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .campaign {
+      margin-top: 78px;
+      padding: clamp(25px, 4vw, 42px);
+      color: white;
+      background: var(--green);
+      border-radius: 30px;
+      overflow: hidden;
+      position: relative;
+    }
+    .campaign::after {
+      content: "";
+      position: absolute;
+      width: 260px; height: 260px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+      left: -110px; bottom: -170px;
+      pointer-events: none;
+    }
+    .campaign .section-kicker { color: #f2cc70; }
+    .campaign h2 { color: #fffdf8; }
+    .campaign .section-desc { color: rgba(255,255,255,.78); }
+
+    .slider {
+      position: relative;
+      z-index: 1;
+      margin-top: 26px;
+    }
+    .slider:focus { outline: none; }
+    .slider-viewport {
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.22);
+      box-shadow: 0 12px 30px rgba(0,0,0,.18);
+      touch-action: pan-y;
+      background: rgba(0,0,0,.12);
+    }
+    .slider-track {
+      display: flex;
+      direction: ltr;
+      transition: transform .55s cubic-bezier(.22, 1, .36, 1);
+      will-change: transform;
+    }
+    .slide {
+      flex: 0 0 100%;
+      min-width: 100%;
+      aspect-ratio: 1024 / 369;
+      overflow: hidden;
+    }
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    .slider-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .slider-btn {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 50%;
+      background: rgba(255,255,255,.12);
+      color: #fffdf8;
+      cursor: pointer;
+      padding: 0;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .slider-btn:hover { background: rgba(255,255,255,.22); }
+    .slider-btn:active { transform: scale(.94); }
+    .slider-btn:focus-visible,
+    .slider-dot:focus-visible {
+      outline: 2px solid #f2cc70;
+      outline-offset: 2px;
+    }
+    .slider-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .slider-dot {
+      width: 10px;
+      height: 10px;
+      padding: 0;
+      border: 0;
+      border-radius: 999px;
+      background: rgba(255,255,255,.35);
+      cursor: pointer;
+      transition: width .25s ease, background .25s ease;
+    }
+    .slider-dot.is-active {
+      width: 28px;
+      background: #f2cc70;
+    }
+
+    .event {
+      margin-top: 78px;
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 30px;
+      align-items: stretch;
+    }
+    .event-intro {
+      padding: 35px 4px;
+    }
+    .event-intro p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 12px 0 0;
+    }
+    .event-panel {
+      padding: 30px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      box-shadow: 0 12px 35px rgba(58,49,36,.04);
+    }
+    .event-row {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 15px;
+      align-items: center;
+      padding: 12px 0;
+    }
+    .event-row + .event-row { border-top: 1px solid var(--line); }
+    .event-icon {
+      width: 46px; height: 46px;
+      display: grid; place-items: center;
+      color: var(--green);
+      background: #edf2eb;
+      border-radius: 15px;
+    }
+    .event-label { color: var(--muted); font-size: 11px; }
+    .event-value { font-size: 15px; font-weight: 700; }
+    .map-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 18px;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(53,87,68,.35);
+      padding-bottom: 4px;
+    }
+
+    .closing {
+      margin: 78px 0 30px;
+      text-align: center;
+      padding: 46px 24px;
+      background: #f5e5e7;
+      border: 1px solid rgba(233,166,191,.25);
+      border-radius: 28px;
+    }
+    .closing .flower { font-size: 24px; }
+    .closing h2 { margin-top: 5px; }
+    .closing p { color: var(--muted); font-size: 14px; margin: 8px 0 20px; }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 8px 0 28px;
+      color: #8a877e;
+      font-size: 12px;
+    }
+    footer strong { color: var(--green); }
+
+    @media (max-width: 780px) {
+      .wrap { width: min(100% - 28px, 1120px); }
+      .topbar { padding: 18px 0; gap: 12px; }
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 26px 20px;
+        min-height: auto;
+        border-radius: 26px;
+      }
+      .hero-copy { order: 1; }
+      .hero-art { order: 2; min-height: 215px; }
+      .hero-terrarium { max-width: 285px; }
+      .art-halo { width: 220px; }
+      .art-leaf { width: 42px; height: 42px; top: 8%; left: 6%; }
+      .art-note { font-size: 11px; padding: 7px 12px; bottom: 6px; }
+      .campaign { margin-top: 40px; padding: 24px 18px; border-radius: 26px; }
+      .slider { margin-top: 18px; }
+      .slider-viewport { border-radius: 14px; }
+      .event { grid-template-columns: 1fr; gap: 14px; margin-top: 42px; }
+      .event-intro { padding: 0 2px; }
+      .event-panel { padding: 20px; border-radius: 22px; }
+      .closing { margin: 42px 0 22px; padding: 34px 20px; border-radius: 26px; }
+    }
+    @media (max-width: 480px) {
+      .wrap { width: min(100% - 24px, 1120px); }
+      .topbar { padding: 14px 0; gap: 10px; }
+      .brand { font-size: 13px; gap: 9px; }
+      .brand-mark { width: 34px; height: 34px; border-radius: 11px; }
+      .top-link { font-size: 12px; }
+      .hero { border-radius: 24px; padding: 22px 18px; gap: 16px; }
+      .eyebrow { font-size: 12px; padding: 6px 12px; margin-bottom: 14px; line-height: 1.6; }
+      h1 { font-size: clamp(27px, 7.6vw, 38px); letter-spacing: -0.8px; line-height: 1.5; }
+      h1 .highlight::after { height: 10px; bottom: 5px; }
+      .intro { font-size: 14px; margin: 12px 0 18px; }
+      .actions { flex-direction: column; align-items: stretch; gap: 10px; }
+      .btn { width: 100%; min-height: 46px; }
+      .hero-art { min-height: 200px; }
+      .hero-terrarium { max-width: 270px; }
+      .art-halo { width: 210px; }
+      .art-halo::after { inset: 16px; }
+      .campaign { margin-top: 32px; padding: 22px 16px; border-radius: 24px; }
+      h2 { font-size: clamp(22px, 6vw, 28px); }
+      .section-desc { font-size: 13.5px; }
+      .slider-controls { margin-top: 12px; }
+      .event { margin-top: 36px; gap: 14px; }
+      .event-panel { padding: 18px; border-radius: 22px; }
+      .event-row { grid-template-columns: 42px 1fr; gap: 12px; padding: 11px 0; }
+      .event-icon { width: 42px; height: 42px; border-radius: 13px; }
+      .event-value { font-size: 14px; }
+      .closing { margin: 36px 0 20px; padding: 30px 18px; border-radius: 24px; }
+      footer { flex-direction: column; align-items: flex-start; gap: 6px; font-size: 12px; padding: 6px 0 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn, .slider-track, .slider-btn, .slider-dot { transition: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#" aria-label="غرفه گل و گیاه">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M12 21V11M12 14C5.5 14 4 9 4 5c5.6 0 8 2.5 8 7M12 17c0-5 3-8 8-8 0 4.8-2.5 8-8 8Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span>غرفه گل و گیاه</span>
+    </a>
+    <a class="top-link" href="#event">زمان و مکان غرفه</a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> به مناسبت ولادت حضرت زهرا (س) · روز زن و مادر</div>
+        <h1 id="main-title">
+          برای کسی که از <span class="highlight">خواب</span> خودش<br>
+          برای شما زد
+        </h1>
+        <p class="intro">
+          برای تمام لحظه‌هایی که بی‌صدا مراقبمان بودند؛
+          یک هدیه‌ی سبز و ماندگار، برای گفتنِ یک «ممنونم» از صمیم قلب.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#event">
+            دیدن زمان و مکان
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-secondary" href="#campaign">روایت یک قدردانی</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="تصویرسازی یک تراریوم شیشه‌ای">
+        <div class="art-halo"></div>
+        <svg class="art-leaf" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M12 51C13 27 29 11 53 9c-1 23-16 40-41 42Z" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M12 51 43 20M26 37l-2-13M34 29l13 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="hero-terrarium" viewBox="0 0 420 350" width="100%" role="img" aria-label="تراریوم شیشه‌ای با گیاهان سبز">
+          <ellipse cx="210" cy="303" rx="130" ry="17" fill="#355744" opacity=".09"/>
+          <path d="M84 187c0-78 56-135 126-135s126 57 126 135v54c0 31-57 55-126 55S84 272 84 241v-54Z" fill="#fff" fill-opacity=".38" stroke="#779283" stroke-width="3"/>
+          <path d="M87 190c38 29 211 31 246 0" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+          <path d="M91 230c45 29 193 30 238 0v13c-4 29-57 49-119 49S95 272 91 243v-13Z" fill="#8b684d" opacity=".85"/>
+          <path d="M102 229c39 19 180 21 216 0" stroke="#d6b18b" stroke-width="5" stroke-linecap="round"/>
+          <path d="M209 228c-1-42-5-81-22-112M208 225c10-43 27-70 55-93M207 225c-24-28-45-40-70-45" stroke="#456d50" stroke-width="4" stroke-linecap="round"/>
+          <path d="M184 143c-33 3-46-14-46-37 25-5 47 8 46 37ZM184 143c-2-25 9-42 30-49 10 22-1 43-30 49ZM252 164c-5-28 10-49 36-55 9 27-5 48-36 55ZM252 165c-29 2-43-12-43-34 25-7 43 4 43 34ZM161 185c-25-1-39-13-40-34 23-5 41 7 40 34ZM207 194c-2-25 9-41 28-48 10 20 0 40-28 48Z" fill="#6e9872"/>
+          <path d="M184 143c-33 3-46-14-46-37 25-5 47 8 46 37ZM252 164c-5-28 10-49 36-55 9 27-5 48-36 55ZM161 185c-25-1-39-13-40-34 23-5 41 7 40 34Z" fill="#94b794"/>
+          <path d="M130 235c13-4 23-4 34 0M255 239c11-6 22-7 34-4" stroke="#d9c6a8" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="155" cy="248" r="5" fill="#f3d28c"/><circle cx="181" cy="258" r="4" fill="#e9a6bf"/><circle cx="275" cy="252" r="5" fill="#f3d28c"/><circle cx="297" cy="239" r="4" fill="#e9a6bf"/>
+          <path d="M112 93c-17 20-23 41-23 66M306 76c20 23 29 47 30 70" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+        </svg>
+        <div class="art-note">یک تکه طبیعت برای یک دلِ عزیز</div>
+      </div>
+    </section>
+
+    <section class="campaign" id="campaign" aria-labelledby="campaign-title">
+      <div class="section-kicker">روایت یک قدردانی</div>
+      <h2 id="campaign-title">برای آن‌که همیشه به فکر ما بود</h2>
+      <p class="section-desc">گاهی یک هدیه، راهی ساده برای دیدن و به یاد آوردن تمام زحمت‌هایی است که شاید کمتر درباره‌شان حرف زده‌ایم.</p>
+
+      <div class="slider" tabindex="0" aria-roledescription="اسلایدر تصاویر" aria-label="پوسترهای روایت یک قدردانی">
+        <div class="slider-viewport">
+          <div class="slider-track">
+            <div class="slide">
+              <img src="slide-1.jpg" alt="برای کسی که از تفریح خودش برای شما زد" loading="eager">
+            </div>
+            <div class="slide">
+              <img src="slide-2.jpg" alt="برای کسی که از آرامش خودش برای شما زد" loading="lazy">
+            </div>
+            <div class="slide">
+              <img src="slide-3.jpg" alt="برای کسی که از خواب خودش برای شما زد" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button type="button" class="slider-btn slider-prev" aria-label="اسلاید قبلی">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="slider-dots" role="tablist" aria-label="انتخاب اسلاید">
+            <button type="button" class="slider-dot is-active" aria-label="اسلاید ۱" aria-current="true"></button>
+            <button type="button" class="slider-dot" aria-label="اسلاید ۲"></button>
+            <button type="button" class="slider-dot" aria-label="اسلاید ۳"></button>
+          </div>
+
+          <button type="button" class="slider-btn slider-next" aria-label="اسلاید بعدی">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="event" id="event" aria-labelledby="event-title">
+      <div class="event-intro">
+        <div class="section-kicker">منتظر دیدارتان هستیم</div>
+        <h2 id="event-title">قرار ما کجاست؟</h2>
+        <p>به مناسبت ولادت حضرت زهرا سلام‌الله‌علیها، روز زن و روز مادر، در کنار هم لحظه‌ای برای قدردانی می‌سازیم.</p>
+      </div>
+      <div class="event-panel">
+        <div class="event-row">
+          <div class="event-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M7 3v4M17 3v4M3 10h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <div><div class="event-label">تاریخ برگزاری</div><div class="event-value">۷ تا ۱۰ آذرماه</div></div>
+        </div>
+        <div class="event-row">
+          <div class="event-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div><div class="event-label">زمان بازدید</div><div class="event-value">پس از نماز ظهر و پس از نماز مغرب</div></div>
+        </div>
+        <div class="event-row">
+          <div class="event-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+          </div>
+          <div><div class="event-label">مکان غرفه</div><div class="event-value">مسجد دانشگاه امام صادق (ع)</div></div>
+        </div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF+%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87+%D8%A7%D9%85%D8%A7%D9%85+%D8%B5%D8%A7%D8%AF%D9%82" target="_blank" rel="noopener noreferrer">
+          باز کردن مکان در نقشه
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="flower" aria-hidden="true">✿</div>
+      <h2>یک شاخه، یک گلدان، یک دنیا حرف</h2>
+      <p>برای کسی که همیشه از خودش گذشت تا حال ما خوب باشد.</p>
+      <a class="btn btn-primary" href="#event">در غرفه می‌بینیمتان</a>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>به احترام تمام مادران و زنان زندگی‌مان</span>
+    <strong>با مهر، غرفه گل و گیاه</strong>
+  </footer>
+
+  <script>
+    (function () {
+      const slider = document.querySelector('.slider');
+      if (!slider) return;
+
+      const track = slider.querySelector('.slider-track');
+      const slides = Array.from(slider.querySelectorAll('.slide'));
+      const dots = Array.from(slider.querySelectorAll('.slider-dot'));
+      const prevBtn = slider.querySelector('.slider-prev');
+      const nextBtn = slider.querySelector('.slider-next');
+      const viewport = slider.querySelector('.slider-viewport');
+      const total = slides.length;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      let current = 0;
+      let timer = null;
+      let touchStartX = 0;
+      let touchStartY = 0;
+
+      function goTo(index) {
+        current = (index + total) % total;
+        track.style.transform = `translateX(-${current * 100}%)`;
+        dots.forEach((dot, i) => {
+          const active = i === current;
+          dot.classList.toggle('is-active', active);
+          if (active) {
+            dot.setAttribute('aria-current', 'true');
+          } else {
+            dot.removeAttribute('aria-current');
+          }
+        });
+      }
+
+      function stopAuto() {
+        if (timer) {
+          clearInterval(timer);
+          timer = null;
+        }
+      }
+
+      function startAuto() {
+        if (reduceMotion) return;
+        stopAuto();
+        timer = setInterval(() => goTo(current + 1), 4000);
+      }
+
+      prevBtn.addEventListener('click', () => {
+        goTo(current - 1);
+        startAuto();
+      });
+
+      nextBtn.addEventListener('click', () => {
+        goTo(current + 1);
+        startAuto();
+      });
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          goTo(i);
+          startAuto();
+        });
+      });
+
+      viewport.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+        touchStartY = e.changedTouches[0].clientY;
+        stopAuto();
+      }, { passive: true });
+
+      viewport.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy)) {
+          goTo(dx < 0 ? current + 1 : current - 1);
+        }
+        startAuto();
+      }, { passive: true });
+
+      slider.addEventListener('mouseenter', stopAuto);
+      slider.addEventListener('mouseleave', startAuto);
+      slider.addEventListener('focusin', stopAuto);
+      slider.addEventListener('focusout', startAuto);
+
+      slider.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          goTo(current + 1);
+          startAuto();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          goTo(current - 1);
+          startAuto();
+        }
+      });
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          stopAuto();
+        } else {
+          startAuto();
+        }
+      });
+
+      goTo(0);
+      startAuto();
+    })();
+  </script>
+</body>
+</html>
